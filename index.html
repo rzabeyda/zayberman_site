@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Роман Зейберман — ссылки</title>
+<meta name="description" content="Роман Зейберман: билдер, блогер, консультант. YouTube, Telegram, TikTok, Instagram, услуги и поддержка.">
+<meta property="og:title" content="Роман Зейберман">
+<meta property="og:description" content="Билдер · Блогер · Консультант">
+<meta property="og:image" content="https://zayberman.com/img/avatar.jpg?v=2">
+<meta property="og:url" content="https://zayberman.com/">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/avatar.jpg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000; --card:#0a0a0c; --line:rgba(255,255,255,.14); --line2:rgba(255,255,255,.28);
+  --text:#fff; --muted:#8e8e96;
+  --glow:0 0 18px rgba(255,255,255,.10), inset 0 0 18px rgba(255,255,255,.03);
+  --glow2:0 0 26px rgba(255,255,255,.22), inset 0 0 22px rgba(255,255,255,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);background:var(--bg);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+body::before{content:"";position:fixed;left:50%;top:-30vh;width:900px;max-width:140vw;height:70vh;transform:translateX(-50%);pointer-events:none;z-index:0;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.07),transparent 70%)}
+.wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:28px 24px 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px}
+
+/* profile */
+.profile{display:flex;align-items:center;gap:18px;text-align:left;min-width:0}
+.ava{flex:none;width:76px;height:76px;border-radius:50%;padding:2px;background:#fff;box-shadow:0 0 22px rgba(255,255,255,.45),0 0 60px rgba(255,255,255,.15)}
+.ava img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #000;display:block}
+.name{font-size:28px;font-weight:900;letter-spacing:-.01em;line-height:1.1;text-shadow:0 0 24px rgba(255,255,255,.25)}
+.handle{margin-top:2px;color:var(--muted);font-size:14px;font-weight:700}
+.tags{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+
+/* navigation */
+.tabs{margin:36px auto 32px;display:flex;gap:6px;padding:6px;border-radius:30px;border:1px solid var(--line);background:#08080a;width:min(520px,100%);box-shadow:0 0 30px rgba(255,255,255,.04)}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;border:1.5px solid transparent;background:none;color:var(--muted);font:800 15px Nunito,sans-serif;padding:10px 8px;border-radius:24px;cursor:pointer;transition:.2s}
+.tab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab:hover{color:#fff}
+.tab.on{color:#fff;background:#111114;border-color:rgba(255,255,255,.85);box-shadow:0 0 14px rgba(255,255,255,.35),inset 0 0 10px rgba(255,255,255,.08)}
+/* desktop: header bar with profile left, text tabs with neon underline right */
+@media (min-width:761px){
+  .top{padding:16px 22px;border:1px solid var(--line);border-radius:24px;background:var(--card);box-shadow:var(--glow);margin-bottom:24px}
+  .tabs{margin:0;width:auto;flex:none;gap:10px;padding:0;border:0;background:none;box-shadow:none;border-radius:0}
+  .tab{flex:none;flex-direction:row;gap:9px;font-size:17px;padding:12px 20px;border:1.5px solid var(--line2);border-radius:16px;color:#c9c9cf;background:#000}
+  .tab svg{width:20px;height:20px}
+  .tab:hover{border-color:rgba(255,255,255,.6);color:#fff;box-shadow:0 0 12px rgba(255,255,255,.15)}
+  .tab.on{color:#000;background:#fff;border-color:#fff;box-shadow:0 0 18px rgba(255,255,255,.55),0 0 40px rgba(255,255,255,.2)}
+}
+
+.panel{display:none;animation:in .35s ease}
+.panel.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* tiles: desktop = square grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{position:relative;border-radius:22px;padding:18px 20px;display:flex;flex-direction:row;align-items:center;gap:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--glow);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.tile::after{content:"";position:absolute;width:60%;aspect-ratio:1;right:-20%;bottom:-25%;border-radius:50%;background:#fff;filter:blur(70px);opacity:.05;transition:opacity .3s;pointer-events:none}
+.tile:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.7);box-shadow:var(--glow2)}
+.tile:hover::after{opacity:.12}
+.ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#000;border:1px solid var(--line2);box-shadow:0 0 14px rgba(255,255,255,.12);flex:none}
+.ico svg{width:27px;height:27px;fill:#fff}
+.ico.b-yt{background:#fff;border-color:#fff}
+.ico.b-tg{background:linear-gradient(180deg,#37aee2,#1e96c8);border-color:transparent}
+.ico.b-tg svg{transform:translateX(-1px)}
+.ico.b-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);border-color:transparent}
+.ico.b-pp{background:linear-gradient(180deg,#0079c1,#003087);border-color:transparent}
+.ico .tt-c{fill:#25f4ee;transform:translate(-1.2px,-1.2px)}
+.ico .tt-r{fill:#fe2c55;transform:translate(1.2px,1.2px)}
+.txt b{display:block;font-size:20px;font-weight:900}
+.txt small{display:block;margin-top:2px;font-size:15px;color:var(--muted);font-weight:700}
+
+/* services */
+.offer{border-radius:24px;border:1px solid var(--line);background:var(--card);box-shadow:var(--glow);padding:24px 26px;position:relative;overflow:hidden}
+.offer::after{content:"";position:absolute;width:300px;height:300px;right:-120px;top:-150px;border-radius:50%;background:#fff;filter:blur(110px);opacity:.08;pointer-events:none}
+.offer h2{font-size:26px;line-height:1.15;font-weight:900}
+.offer p{margin-top:6px;color:var(--muted);font-size:15px;font-weight:700}
+.chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.chips span{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#000;font-size:14px;font-weight:800}
+.chips svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2}
+.buy{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.price{font-size:38px;font-weight:900;line-height:1;text-shadow:0 0 22px rgba(255,255,255,.3)}
+.cta{display:inline-flex;align-items:center;gap:9px;background:#fff;color:#000;font-weight:900;font-size:16px;padding:13px 22px;border-radius:999px;box-shadow:0 0 20px rgba(255,255,255,.3);transition:.2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(255,255,255,.5)}
+.cta svg{width:17px;height:17px;fill:#000}
+.offer.consult{margin-top:16px}
+.offer p{line-height:1.5}
+.note{color:var(--muted);font-weight:800;font-size:15px}
+.tile.wide{margin-top:16px;aspect-ratio:auto;flex-direction:row;align-items:center;justify-content:flex-start;gap:20px;min-height:112px}
+
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid2 .tile{min-height:0}
+.thanks{margin-top:28px;text-align:center;color:var(--muted);font-size:16px;font-weight:700}
+
+
+/* mobile: rows + bottom bar */
+@media (max-width:760px){
+  .wrap{padding:22px 16px calc(100px + env(safe-area-inset-bottom))}
+  .profile{gap:14px}
+  .ava{width:64px;height:64px}
+  .name{font-size:22px}
+  .handle{font-size:13px}
+  .tags span{font-size:11px;padding:3px 9px}
+  .tabs{position:fixed;left:0;right:0;bottom:0;margin:0;width:auto;z-index:10;
+    padding:6px 10px calc(6px + env(safe-area-inset-bottom));border-radius:24px 24px 0 0;border-width:1px 0 0;
+    background:#060607;box-shadow:0 -10px 30px rgba(0,0,0,.9),0 -1px 18px rgba(255,255,255,.06)}
+  .tab{font-size:13px;padding:5px 4px;gap:2px;border-radius:18px}
+  .tab svg{width:21px;height:21px}
+  .panels{margin-top:20px}
+  .grid,.grid2{grid-template-columns:1fr;gap:12px}
+  .tile,.grid2 .tile,.tile.wide{aspect-ratio:auto;flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;padding:14px 16px;border-radius:20px;min-height:66px;margin-top:0}
+  .tile.wide{margin-top:12px}
+  .tile:hover{transform:none}
+  .tile:active{transform:scale(.98);border-color:rgba(255,255,255,.7);box-shadow:var(--glow2)}
+  .ico{width:44px;height:44px;border-radius:13px}
+  .ico svg{width:22px;height:22px}
+  .txt b{font-size:18px}
+  .txt small{font-size:14px}
+  .offer{padding:20px 18px;border-radius:22px}
+  .offer h2{font-size:20px}
+  .offer.consult{margin-top:12px}
+  .chips span{font-size:13px;padding:6px 10px}
+  .price{font-size:32px}
+  .cta{font-size:15px;padding:12px 18px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.9 4.1 18.6 19.7c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.3l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 2.8c.9-.3 1.7.2 1.4 1.3z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-9 2.2-9 5.5V22h18v-2.5c0-3.3-4.6-5.5-9-5.5z"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8.1 8.1 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><path d="M18 3v2h-2V3H8v2H6V3H4v18h2v-2h2v2h8v-2h2v2h2V3h-2zM8 17H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V7h2v2zm10 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V7h2v2z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1A6 6 0 0 1 16.5 3C19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z"/></symbol>
+  <symbol id="i-pp" viewBox="0 0 24 24"><path d="M7.1 21.3H3.4a.6.6 0 0 1-.6-.7L5.7 2.4A.9.9 0 0 1 6.6 1.7h6.8c3.6 0 5.9 1.9 5.3 5.4-.7 4.3-3.6 6.2-7.3 6.2H9.6c-.5 0-.8.3-.9.8l-1.6 7.2zm13.3-13.2c-.8 4.6-4 6.6-8 6.6h-1.4l-1.3 6.9c0 .3.2.5.5.5h3a.8.8 0 0 0 .8-.7l.6-3.6c.1-.4.4-.7.8-.7h.6c3.3 0 5.6-1.6 6.2-5.2.3-1.6 0-2.9-.8-3.8z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zM5 9h14v11H5V9zm2 3v2h2v-2H7zm4 0v2h2v-2h-2zm4 0v2h2v-2h-2z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 8V4M8 14h.01M16 14h.01"/></symbol>
+  <!-- outline icons for navigation -->
+  <symbol id="n-links" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="n-code" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></symbol>
+  <symbol id="n-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+</svg>
+
+<main class="wrap">
+  <div class="top">
+  <header class="profile">
+    <div class="ava"><img src="img/avatar.jpg?v=2" alt="Роман Зейберман" width="132" height="132"></div>
+    <div class="info">
+    <h1 class="name">Роман Зейберман</h1>
+    <div class="handle">@zayberman</div>
+    <div class="tags"><span>Билдер</span><span>Блогер</span><span>Консультант</span></div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab on" data-tab="links" role="tab"><svg><use href="#n-links"/></svg>Ссылки</button>
+    <button class="tab" data-tab="services" role="tab"><svg><use href="#n-code"/></svg>Услуги</button>
+    <button class="tab" data-tab="support" role="tab"><svg><use href="#n-heart"/></svg>Поддержать</button>
+  </nav>
+  </div>
+
+  <div class="panels">
+    <section class="panel on" id="links">
+      <div class="grid">
+        <a class="tile" href="https://www.youtube.com/@zayberman" target="_blank" rel="noopener">
+          <div class="ico b-yt"><svg viewBox="0 0 24 24"><path fill="#ff0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6V8.4l6.2 3.6z"/></svg></div>
+          <div class="txt"><b>YouTube</b><small>Мой канал</small></div>
+        </a>
+        <a class="tile" href="https://t.me/zayberman1" target="_blank" rel="noopener">
+          <div class="ico b-tg"><svg><use href="#i-tg"/></svg></div>
+          <div class="txt"><b>Telegram</b><small>Мой канал</small></div>
+        </a>
+        <a class="tile" href="https://t.me/zayberman" target="_blank" rel="noopener">
+          <div class="ico b-tg"><svg><use href="#i-tg"/></svg></div>
+          <div class="txt"><b>Написать мне</b><small>В Telegram</small></div>
+        </a>
+        <a class="tile" href="https://www.tiktok.com/@zayberman" target="_blank" rel="noopener">
+          <div class="ico"><svg viewBox="0 0 24 24"><use class="tt-c" href="#i-tt"/><use class="tt-r" href="#i-tt"/><use href="#i-tt"/></svg></div>
+          <div class="txt"><b>TikTok</b></div>
+        </a>
+        <a class="tile" href="https://www.instagram.com/zayberman" target="_blank" rel="noopener">
+          <div class="ico b-ig"><svg><use href="#i-ig"/></svg></div>
+          <div class="txt"><b>Instagram</b></div>
+        </a>
+        <a class="tile" href="https://t.me/zayberman_bot" target="_blank" rel="noopener">
+          <div class="ico"><svg><use href="#i-film"/></svg></div>
+          <div class="txt"><b>Что я смотрю</b><small>Фильмы и сериалы</small></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="panel" id="services">
+      <div class="offer">
+        <h2>Создам сайт, магазин или бота</h2>
+        <p>Под ключ: дизайн, домен, сервер и запуск.</p>
+        <div class="chips"><span><svg><use href="#i-globe"/></svg>Сайты</span><span><svg><use href="#i-bag"/></svg>Магазины</span><span><svg><use href="#i-bot"/></svg>Боты и Mini Apps</span></div>
+        <div class="buy"><b class="price">$200</b><a class="cta" href="https://t.me/zayberman" target="_blank" rel="noopener"><svg><use href="#i-tg"/></svg>Обсудить проект</a></div>
+      </div>
+      <div class="offer consult">
+        <h2>Консультация</h2>
+        <p>Помогу, когда кажется, что выхода нет: бросила девушка, не складываются отношения с женщинами, тупик на работе или непонятно, как жить дальше. Я меняю мышление: покажу, как правильно использовать законы Вселенной себе на благо. Разберём ситуацию и найдём решение.</p>
+        <div class="chips"><span>Отношения</span><span>Расставание</span><span>Работа</span><span>Мышление</span><span>Законы Вселенной</span><span>Как жить дальше</span></div>
+        <div class="buy"><span class="note">Запись через бота</span><a class="cta" href="https://t.me/zaybermanbot" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Записаться</a></div>
+      </div>
+    </section>
+
+    <section class="panel" id="support">
+      <div class="grid2">
+        <a class="tile" href="https://t.me/tribute/app?startapp=diuS" target="_blank" rel="noopener">
+          <div class="ico b-tg"><svg><use href="#i-tg"/></svg></div>
+          <div class="txt"><b>Tribute</b><small>Донат в рублях</small></div>
+        </a>
+        <a class="tile" href="https://paypal.me/zayberman" target="_blank" rel="noopener">
+          <div class="ico b-pp"><svg><use href="#i-pp"/></svg></div>
+          <div class="txt"><b>PayPal</b><small>Доллары и евро</small></div>
+        </a>
+      </div>
+      <p class="thanks">Спасибо, что поддерживаешь!</p>
+    </section>
+  </div>
+</main>
+
+<script>
+const tabs=document.querySelectorAll('.tab'),panels=document.querySelectorAll('.panel');
+function show(id,push){
+  if(!document.getElementById(id))id='links';
+  tabs.forEach(t=>t.classList.toggle('on',t.dataset.tab===id));
+  panels.forEach(p=>p.classList.toggle('on',p.id===id));
+  if(push)history.replaceState(null,'',id==='links'?location.pathname:'#'+id);
+}
+tabs.forEach(t=>t.addEventListener('click',()=>{show(t.dataset.tab,true);if(innerWidth<=760)scrollTo({top:0,behavior:'smooth'})}));
+show(location.hash.slice(1)||'links');
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+</script>
+</body>
+</html>
